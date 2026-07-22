@@ -4,3 +4,12 @@ function somma(a, b){
     return a + b;
 }
 console.log(somma(9,5));
+
+/*Definisci la stessa funzione somma ma come funzione anonima assegnata a una variabile*/
+
+somma2 = function(a,b) {
+    return a + b;
+}
+
+console.log(somma2(4,5));
+
