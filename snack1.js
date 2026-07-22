@@ -7,7 +7,7 @@ console.log(somma(9,5));
 
 /*Definisci la stessa funzione somma ma come funzione anonima assegnata a una variabile*/
 
-somma2 = function(a,b) {
+const somma2 = function(a,b) {
     return a + b;
 }
 
@@ -15,6 +15,6 @@ console.log(somma2(4,5));
 
 /*Riscrivi la funzione somma con la sintassi delle arrow functions.*/
 
-somma3 = (a, b) => a + b;
+const somma3 = (a, b) => a + b;
 
 console.log(somma3(3,6));
